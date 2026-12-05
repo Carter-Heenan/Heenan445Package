@@ -1,3 +1,4 @@
+#'@export
 fizzbuzz <- function(n) {
   output <- character(n)
 
